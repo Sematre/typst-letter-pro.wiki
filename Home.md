@@ -1,1 +1,1 @@
-Welcome to the typst-letter wiki!
+Welcome to the typst-letter-pro wiki!
