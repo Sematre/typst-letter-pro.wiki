@@ -4,7 +4,8 @@ typst-letter-pro
 ### [Home](./Home)
 
 ### Documentation
-* [v1.0.0](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v1.0.0.pdf) (latest)
+* [v2.0.0](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v2.0.0.pdf) (latest)
+* [v1.0.0](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v1.0.0.pdf)
 
 ### Examples
 * [Simple letter](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/simple_letter.pdf)
