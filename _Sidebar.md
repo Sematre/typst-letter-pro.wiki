@@ -8,6 +8,10 @@ typst-letter-pro
 * [v2.0.0](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v2.0.0.pdf)
 * [v1.0.0](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/documentation-v1.0.0.pdf)
 
+### Layout
+* [Generic](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/letter-generic-layout.pdf)
+* [Simple](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/letter-simple-layout.pdf)
+
 ### Examples
 * [Simple letter](https://raw.githubusercontent.com/wiki/Sematre/typst-letter-pro/simple_letter.pdf)
 
